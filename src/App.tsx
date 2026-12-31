@@ -317,7 +317,7 @@ function App() {
                         style={{ overflow: "hidden", padding: 0 }}
                     >
                         <img
-                            src="/images/about.jpg"
+                            src="/images/about.png"
                             alt="Om Prakash Sharma"
                             style={{
                                 width: "100%",
