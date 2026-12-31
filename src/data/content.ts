@@ -2,19 +2,44 @@ import { projects } from "./projects";
 
 export const personalInfo = {
   name: "Om Prakash Sharma",
-  eyebrow: "TECH LEAD & SENIOR BACKEND ARCHITECT",
+  eyebrow: "Engineering Manager | Distributed Systems, DevOps & AI Agents",
   titleHighlight: "Om Prakash Sharma",
   titlePrefix: "Hi, I’m ",
-  description: "A Tech Lead & Backend Architect dedicated to engineering high-performance scalable systems, leading technical execution and turning complex challenges into robust production solutions.",
-  chips: ["Technical Lead", "System Architecture", "JavaScript Engineer", "NodeJS", "Python", "Java", "React", "Angular", "PWA", "PostgreSQL", "MongoDB", "Docker/Kubernetes", "Nginx", "Jenkins", "Gcloud", "AWS"],
+  description:
+    "Engineering Manager with 11+ years of experience building backend systems, microservices, and web apps. I lead teams at JioStar while staying hands-on with code, infra, and AI tools.",
+  chips: [
+    "Engineering Manager",
+    "Distributed Systems",
+    "Microservices",
+    "AI Agents",
+    "Google ADK",
+    "Vertex AI",
+    "Claude",
+    "Python",
+    "Node.js",
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Angular",
+    "Docker",
+    "Kubernetes",
+    "Nginx",
+    "GCP",
+    "AWS",
+    "PostgreSQL",
+    "MongoDB",
+    "Redis"
+  ],
   stats: [
     { value: "11+", label: "Years Experience" },
     { value: `${projects.length}+`, label: "Projects Built" },
     { value: "20+", label: "Technologies" },
-    { value: "100%", label: "Problem Solving" }
+    { value: "100%", label: "Ownership" }
   ],
-  aboutText: "I'm a software architect and backend specialist who loves building scalable, high-availability distributed systems from the ground up. I spend my time designing clean microservices, optimizing for low latency and turning complex business challenges into rock-solid, reliable tech infrastructure that just works.",
-  contactSubtext: "I’m always open to discussing opportunities, collaborations or a good tech conversation.",
+  aboutText:
+    "I've been building software for over 11 years across media, billing, and HR. Currently working as an Engineering Manager at JioStar (earlier Technical Lead at Habilelabs). Most of my day goes into leading delivery, designing APIs and microservices, handling auth (Azure Entra ID SSO/RBAC), and managing deployments with Docker, Kubernetes, and Nginx across GCP, AWS, and on-prem Linux servers. Recently, I've also been building practical AI tools with Python, FastAPI, Google ADK, Vertex AI, and Claude.",
+  contactSubtext:
+    "Always happy to talk about Engineering Management, backend architecture, DevOps, or AI projects.",
   footerText: `© ${new Date().getFullYear()} Om Prakash Sharma`
 };
 
@@ -26,87 +51,104 @@ export const navLinks = [
 ];
 
 export const skills = [
-  ['Frontend', 'React, Angular, Ionic, PWA, Component architecture'],
-  ['Backend', 'Node.js, Python, Express.js, NestJS, FastAPI, GraphQL, REST APIs, Streams'],
-  ['Database', 'MongoDB, PostgreSQL, MSSQL, Redis'],
-  ['DevOps', 'AWS, GCP, Docker, Docker Swarm, CI/CD, Nginx, Linux'],
-  ['Communication', 'WebSocket, SSE, Redis Pub/Sub, gRPC'],
-  ['System Design', 'Scalability, Caching, Load balancing, Patterns'],
-  ['Security', 'OAuth2, RBAC, JWT, Rate limiting, Data encryption, OWASP practices'],
-  ['Architecture', 'Modular Monolith, Microservices, Multi-Tenant, Event-Driven Systems']
+  ["AI & Agents", "Google ADK, Vertex AI, Gemini, Claude Tool Calling, RAG, ChromaDB"],
+  ["Architecture", "Distributed Systems, Microservices, Modular Monolith, Multi-Tenant, Event-Driven Systems"],
+  ["DevOps & Infra", "GCP, AWS, Docker, Kubernetes, Docker Swarm, Nginx (Reverse Proxy & Load Balancing), CI/CD, Jenkins, Linux"],
+  ["Backend", "Python, FastAPI, Node.js, Express.js, NestJS, GraphQL, REST APIs, Streams"],
+  ["Frontend", "JavaScript, TypeScript, React, Angular, Ionic, PWA"],
+  ["Database", "PostgreSQL, MongoDB, MSSQL, Redis"],
+  ["Communication", "WebSocket, SSE, Redis Pub/Sub, gRPC"],
+  ["Security", "Azure Entra ID, OAuth2, RBAC, JWT, Rate Limiting, Encryption"]
 ];
 
-export const tech = ['React', 'Angular', 'JavaScript', 'TypeScript', 'Node.js', 'Python', 'PostgreSQL', 'MongoDB', 'MSSQL', 'Docker', 'Nginx', 'Linux'];
+export const tech = [
+  "Python",
+  "Node.js",
+  "JavaScript",
+  "TypeScript",
+  "FastAPI",
+  "React",
+  "Angular",
+  "Docker",
+  "Kubernetes",
+  "Nginx",
+  "GCP",
+  "AWS",
+  "PostgreSQL",
+  "MongoDB",
+  "Redis",
+  "Linux"
+];
 
 export const notes = [
-  { title: 'JavaScript — Closures', date: '2026' },
-  { title: 'Node.js — Streams', date: '2026' },
-  { title: 'gRPC vs REST', date: '2026' },
-  { title: 'System Design — Notification System', date: '2026' }
+  { title: "AI Agents — Google ADK & Tool Calling", date: "2026" },
+  { title: "Nginx — Reverse Proxy & Load Balancing", date: "2026" },
+  { title: "Node.js — Streams", date: "2026" },
+  { title: "System Design — Notification System", date: "2026" }
 ];
 
 export const repos = [
-  { name: 'invoice-automation', stars: 12 },
-  { name: 'mlms-portal', stars: 10 },
-  { name: 'rpa-scripts', stars: 8 },
-  { name: 'node-streams-demo', stars: 6 }
+  { name: "invoice-automation", stars: 12 },
+  { name: "mlms-portal", stars: 10 },
+  { name: "rpa-scripts", stars: 8 },
+  { name: "node-streams-demo", stars: 6 }
 ];
 
 export const experiences = [
   {
-    period: 'May 2023 — Present',
-    role: 'Engineering Manager',
-    highlight: 'Current Role',
-    place: 'JioStar India Pvt. Ltd.',
-    desc: 'Leading engineering teams, shaping technical roadmaps and product architecture, designing scalable backend systems and driving cross-functional delivery across internal business applications'
+    period: "May 2023 — Present",
+    role: "Engineering Manager",
+    highlight: "Current Role",
+    place: "JioStar India Pvt. Ltd.",
+    desc: "Leading teams and delivery for internal billing, HR, vendor, and media portals. I work on microservices architecture, Azure Entra ID SSO/RBAC, and deployments using Docker, Kubernetes, and Nginx across GCP, AWS, and on-prem Linux servers—plus moving old workloads off AWS to cut cloud bills and building AI email/document extraction tools."
   },
   {
-    period: 'Jan 2022 — May 2023',
-    role: 'Technical Lead',
-    highlight: '',
-    place: 'Habilelabs Pvt. Ltd.',
-    desc: 'Leading technical teams, driving architecture decisions, building scalable backend services and managing end-to-end product delivery.'
+    period: "Jan 2022 — May 2023",
+    role: "Technical Lead",
+    highlight: "",
+    place: "Habilelabs Pvt. Ltd.",
+    desc: "Led dev teams, handled architecture calls, built backend APIs in Node.js and JavaScript/TypeScript, and managed end-to-end releases."
   },
   {
-    period: 'Jun 2019 — Dec 2021',
-    role: 'Associate Technical Lead',
-    highlight: '',
-    place: 'Habilelabs Pvt. Ltd.',
-    desc: 'Led cross-functional development, optimized core backend workflows, and supervised architectural standards.'
+    period: "Jun 2019 — Dec 2021",
+    role: "Associate Technical Lead",
+    highlight: "",
+    place: "Habilelabs Pvt. Ltd.",
+    desc: "Worked with cross-functional teams, improved backend performance, and helped maintain code and architecture quality."
   },
   {
-    period: 'Jun 2017 — May 2019',
-    role: 'Senior Software Engineer',
-    highlight: '',
-    place: 'Habilelabs Pvt. Ltd.',
-    desc: 'Developed robust backend APIs, integrated scalable database solutions, and mentored junior developers.'
+    period: "Jun 2017 — May 2019",
+    role: "Senior Software Engineer",
+    highlight: "",
+    place: "Habilelabs Pvt. Ltd.",
+    desc: "Built REST APIs, handled database work, and mentored junior developers."
   },
   {
-    period: 'Jun 2016 — May 2017',
-    role: 'Web Developer',
-    highlight: '',
-    place: 'Habilelabs Pvt. Ltd.',
-    desc: 'Built dynamic web applications, handled database operations, and executed full-stack integrations.'
+    period: "Jun 2016 — May 2017",
+    role: "Web Developer",
+    highlight: "",
+    place: "Habilelabs Pvt. Ltd.",
+    desc: "Built web apps, managed databases, and integrated frontend with backend APIs."
   },
   {
-    period: 'Jun 2015 — May 2016',
-    role: 'Android Developer',
-    highlight: '',
-    place: 'Habilelabs Pvt. Ltd.',
-    desc: 'Started career developing native Android mobile applications with rich user experience and optimized performance.'
+    period: "Jun 2015 — May 2016",
+    role: "Android Developer",
+    highlight: "",
+    place: "Habilelabs Pvt. Ltd.",
+    desc: "Started my career building native Android apps with a focus on smooth UI and performance."
   },
   {
-    period: 'Jun 2014 — May 2015',
-    role: 'Internship',
-    highlight: '',
-    place: 'Genx Soft Pvt. Ltd.',
-    desc: 'Developed creative native Android mobile applications with rich UX and enhanced performance.'
+    period: "Jun 2014 — May 2015",
+    role: "Internship",
+    highlight: "",
+    place: "Genx Soft Pvt. Ltd.",
+    desc: "Built native Android mobile apps and learned the basics of production app development."
   },
   {
-    period: 'July 2011 — June 2015',
-    role: 'Undergraduate',
-    highlight: '',
-    place: 'GIT Jaipur',
-    desc: 'Completed Bachelor studies in Computer Science and Technology, building an Expense Tracking mobile app and a Centralized Data Sharing project.'
+    period: "July 2011 — June 2015",
+    role: "Undergraduate",
+    highlight: "",
+    place: "GIT Jaipur",
+    desc: "B.Tech in Computer Science and Technology. Built an Expense Tracking mobile app and a Centralized Data Sharing project."
   }
 ];

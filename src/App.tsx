@@ -344,7 +344,7 @@ function App() {
                                 <Mail /> Email Me
                             </a>
                             <a
-                                href="https://www.linkedin.com/in/om-prakash-sharma-b73582b9"
+                                href="https://www.linkedin.com/in/om-prakash-sharma-it"
                                 target="_blank"
                                 rel="noreferrer"
                             >
@@ -377,7 +377,7 @@ function App() {
             <footer>
                 <div>
                     <span style={{ fontSize: "10px", color: "var(--muted)" }}>
-                        © 2026 Om Prakash Sharma. All rights reserved.
+                        © 2027 Om Prakash Sharma. All rights reserved.
                     </span>
                 </div>
                 <div className="built-with-tag">
